@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="بورتفوليو مصطفى خليفة — مطوّر مواقع Full Stack باستخدام Node.js و PostgreSQL. مواقع كاملة بلوحة تحكم، دفع أونلاين، وأنظمة حجز وإدارة." />
+<meta name="description" content="بورتفوليو مصطفى خليفة — مطوّر Full Stack وتطبيقات موبايل: Node.js و PostgreSQL و React Native. مواقع كاملة بلوحة تحكم ودفع أونلاين، قوالب جاهزة، شات بوت للمتاجر، و7 تطبيقات أندرويد." />
 <link rel="icon" href="data:," />
 <title>مصطفى خليفة — مطوّر مواقع Full Stack</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -294,6 +294,22 @@
   }
   .game-hud span{background:rgba(0,0,0,.35); padding:3px 9px; border-radius:99px}
 
+  /* ---------- Mini projects (templates & apps) ---------- */
+  .subhead{margin:38px 0 6px; font-size:1.35rem}
+  .subhead-desc{color:var(--ink-2); margin-bottom:18px; max-width:680px}
+  .mini-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:8px}
+  @media (max-width:900px){ .mini-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:560px){ .mini-grid{grid-template-columns:1fr} }
+  .mini-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px; display:flex; flex-direction:column; gap:8px; box-shadow:var(--shadow-sm)}
+  .mini-card .flag{align-self:flex-start; font-size:.78rem; font-weight:700; background:var(--teal-soft); color:var(--teal); padding:4px 11px; border-radius:999px}
+  .mini-card .flag.app{background:var(--orange-soft); color:var(--orange)}
+  .mini-card h3{font-size:1.12rem; line-height:1.4}
+  .mini-card h3 .en{font-family:"JetBrains Mono",monospace; font-size:.78em; color:var(--muted); direction:ltr; unicode-bidi:embed}
+  .mini-card p{color:var(--ink-2); font-size:.94rem; flex:1}
+  .mini-card .tags{margin-top:4px}
+  .mini-card .actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px}
+  .note-box{background:var(--orange-soft); border-radius:12px; padding:12px 16px; font-size:.92rem; color:var(--ink-2); margin:14px 0 4px}
+
   /* ---------- Services ---------- */
   .services-sec{background:var(--bg-2); border-block:1px solid var(--line)}
   .services-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px}
@@ -400,10 +416,11 @@
       <div>
         <span class="status-pill"><span class="status-dot"></span> متاح لشغل فريلانس جديد</span>
         <h1>أهلًا، أنا <span class="name">مصطفى خليفة</span></h1>
-        <p class="role">مطوّر مواقع <span class="mono">Full Stack</span> — ‏Node.js &amp; PostgreSQL</p>
+        <p class="role">مطوّر <span class="mono">Full Stack</span> وتطبيقات موبايل — ‏Node.js · PostgreSQL · React Native</p>
         <p class="lede">
           أبني مواقع كاملة من الصفر: واجهة سريعة، سيرفر وقاعدة بيانات، تسجيل دخول وصلاحيات،
-          لوحة تحكم للإدارة، ودفع أونلاين. مشروعي الرئيسي موقع حقيقي شغّال دلوقتي على الإنترنت
+          لوحة تحكم للإدارة، ودفع أونلاين — وكمان تطبيقات أندرويد بـ React Native وقوالب مواقع
+          جاهزة وشات بوت للمتاجر. مشروعي الرئيسي موقع حقيقي شغّال دلوقتي على الإنترنت
           لمنظمة غير ربحية في أمريكا — مش مجرد تصميم على الورق.
         </p>
         <div class="hero-actions">
@@ -411,8 +428,8 @@
           <a class="btn btn-ghost" href="#contact">كلّمني عن مشروعك</a>
         </div>
         <div class="hero-stats">
-          <div class="stat"><b>1</b><span>موقع كامل منشور وحيّ</span></div>
-          <div class="stat"><b>16+</b><span>جدول قاعدة بيانات في مشروع واحد</span></div>
+          <div class="stat"><b>14+</b><span>مشروع منشور: مواقع وقوالب وتطبيقات</span></div>
+          <div class="stat"><b>7</b><span>تطبيقات أندرويد جاهزة للتحميل</span></div>
           <div class="stat"><b>59/59</b><span>اختبار ناجح على المشروع الرئيسي</span></div>
         </div>
       </div>
@@ -428,6 +445,7 @@
   backend: [<span class="tk-s">"Node.js"</span>, <span class="tk-s">"Express"</span>, <span class="tk-s">"REST APIs"</span>],
   database: [<span class="tk-s">"PostgreSQL"</span>, <span class="tk-s">"Prisma"</span>, <span class="tk-s">"SQL"</span>],
   frontend: [<span class="tk-s">"HTML"</span>, <span class="tk-s">"CSS"</span>, <span class="tk-s">"JavaScript"</span>],
+  mobile: [<span class="tk-s">"React Native"</span>, <span class="tk-s">"Expo"</span>, <span class="tk-s">"Android APK"</span>],
   payments: <span class="tk-s">"Stripe Checkout"</span>,
   auth: [<span class="tk-s">"USER"</span>, <span class="tk-s">"ADMIN"</span>, <span class="tk-s">"SUPER_ADMIN"</span>],
   deployed: <span class="tk-s">"Railway · live in production"</span>,
@@ -437,6 +455,8 @@
           <span class="chip">تسجيل دخول وصلاحيات</span>
           <span class="chip">لوحات تحكم</span>
           <span class="chip">دفع أونلاين</span>
+          <span class="chip">تطبيقات أندرويد</span>
+          <span class="chip">قوالب جاهزة وشات بوت</span>
           <span class="chip">نشر وتشغيل فعلي</span>
         </div>
       </div>
@@ -486,6 +506,11 @@
               أكبر دليل على شغلي هو موقع <strong>Arabic Step for Life</strong>: موقع كامل لمنظمة غير ربحية،
               بنيته من الصفر بـ Node.js و Express و PostgreSQL، ونشرته فعليًا على الإنترنت،
               ولسه أنا المسؤول التقني عنه لحد التشغيل والإطلاق.
+            </p>
+            <p>
+              ووسّعت شغلي بعد كده: بنيت <strong>7 تطبيقات أندرويد</strong> بـ React Native و Expo
+              (دفتر حسابات، أسعار يومية، إدارة جمعيات، تذكير أدوية وغيرها)، و<strong>قوالب مواقع جاهزة</strong>
+              لمطعم وعيادة ومتجر، و<strong>شات بوت تفاعلي للمتاجر</strong> بيرد على العملاء وبياخد طلبات.
             </p>
             <p>
               وبجانب البرمجة، عندي خبرة عملية في <strong>إدخال البيانات وتنسيق الملفات</strong>
@@ -569,8 +594,34 @@
             <span class="tag hot">HTML5</span><span class="tag hot">CSS3</span>
             <span class="tag">JavaScript</span><span class="tag">تصميم متجاوب (موبايل وكمبيوتر)</span>
             <span class="tag">لوحات تحكم Dashboards</span><span class="tag">عربي وإنجليزي (RTL / LTR)</span>
+            <span class="tag">قوالب مواقع جاهزة</span>
           </div>
-          <p class="skill-note">واجهات نظيفة وسريعة بتشتغل على الموبايل والكمبيوتر، وبدعم كامل للعربي والإنجليزي.</p>
+          <p class="skill-note">واجهات نظيفة وسريعة بتشتغل على الموبايل والكمبيوتر، وبدعم كامل للعربي والإنجليزي — منها قوالب جاهزة لمطعم وعيادة أسنان ومتجر ملابس منشورة وحيّة.</p>
+        </div>
+
+        <div class="skill-card">
+          <h3><span class="ic">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </span> تطبيقات الموبايل</h3>
+          <div class="tags">
+            <span class="tag hot">React Native</span><span class="tag hot">Expo</span>
+            <span class="tag">Android APK</span><span class="tag">تشغيل أوفلاين</span>
+            <span class="tag">إشعارات محلية</span><span class="tag">مسح باركود بالكاميرا</span>
+            <span class="tag">إعلانات AdMob</span><span class="tag">رسوم بيانية</span>
+          </div>
+          <p class="skill-note">7 تطبيقات أندرويد عربية (RTL) بتشتغل أوفلاين: حسابات محلات، أسعار يومية، مقارنة أسعار، جمعيات، مصاريف عربية، طلب صنايعي، وتذكير أدوية.</p>
+        </div>
+
+        <div class="skill-card">
+          <h3><span class="ic">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+          </span> شات بوت وواجهات تفاعلية</h3>
+          <div class="tags">
+            <span class="tag hot">Chatbot للمتاجر</span>
+            <span class="tag">ردود عن الأسعار والمواصفات</span><span class="tag">استلام طلبات برقم تتبع</span>
+            <span class="tag">JavaScript تفاعلي</span><span class="tag">عربي وإنجليزي</span>
+          </div>
+          <p class="skill-note">ديمو تفاعلي مبني يدويًا (Scripted Demo) بيحاكي مساعد متجر: بيرد عن الأسعار والتوصيل وبياخد الطلب — بنسختين عربي وإنجليزي.</p>
         </div>
 
         <div class="skill-card">
@@ -594,7 +645,7 @@
       <div class="sec-head">
         <span class="kicker">// 03 — projects</span>
         <h2>أعمالي</h2>
-        <p>مشاريع حقيقية مبنية وشغّالة — أهمها موقع كامل منشور على الإنترنت لعميل فعلي.</p>
+        <p>مشاريع حقيقية مبنية وشغّالة — موقع كامل لعميل فعلي، قوالب حيّة، شات بوت للمتاجر، و7 تطبيقات أندرويد جاهزة للتحميل والتجربة.</p>
       </div>
 
       <!-- Project 1 -->
@@ -620,7 +671,7 @@
               <span class="tag">Prisma</span><span class="tag">Stripe</span><span class="tag">Railway</span>
             </div>
             <div class="project-actions">
-              <a class="btn btn-primary btn-sm" href="https://arabic-step-for-life-production.up.railway.app/" target="_blank" rel="noopener">زيارة الموقع الحيّ ↗</a>
+              <a class="btn btn-primary btn-sm" href="https://arabicstepforlife.org" target="_blank" rel="noopener">زيارة الموقع الحيّ ↗</a>
               <a class="btn btn-ghost btn-sm" href="#contact">عايز موقع زي ده؟</a>
             </div>
           </div>
@@ -628,7 +679,7 @@
             <div class="mock">
               <div class="mock-bar">
                 <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                <span class="mock-url">arabic-step-for-life-production.up.railway.app</span>
+                <span class="mock-url">arabicstepforlife.org</span>
               </div>
               <div class="mock-body">
                 <div class="mock-hero"></div>
@@ -738,6 +789,126 @@
           </div>
         </div>
       </article>
+
+      <!-- Templates -->
+      <h3 class="subhead">قوالب مواقع جاهزة — حيّة دلوقتي</h3>
+      <p class="subhead-desc">ثلاثة قوالب كاملة ومنشورة، كل واحد جاهز للتخصيص باسم نشاطك وألوانه ومحتواه: مطعم، عيادة أسنان، ومتجر ملابس.</p>
+      <div class="mini-grid">
+        <article class="mini-card">
+          <span class="flag">قالب حيّ · مطعم</span>
+          <h3>بيت المشاوي <span class="en">Restaurant Template</span></h3>
+          <p>قالب موقع مطعم كامل: منيو من 24 صنفًا بالصور والأسعار، وأقسام للعروض والحجز — الحجز والطلب بيتموا عبر واتساب مباشرة.</p>
+          <div class="tags"><span class="tag">HTML / CSS / JS</span><span class="tag">منيو 24 صنف</span><span class="tag">حجز واتساب</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://mostafakhlifa.github.io/restaurant-website-template/" target="_blank" rel="noopener">المعاينة الحيّة ↗</a></div>
+        </article>
+        <article class="mini-card">
+          <span class="flag">قالب حيّ · عيادة</span>
+          <h3>عيادة النور <span class="en">Dental Clinic Template</span></h3>
+          <p>قالب موقع عيادة أسنان: عرض الخدمات والأطباء والمواعيد، مع نموذج حجز موعد واضح يسهّل على المريض يوصلك.</p>
+          <div class="tags"><span class="tag">HTML / CSS / JS</span><span class="tag">خدمات العيادة</span><span class="tag">حجز مواعيد</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://mostafakhlifa.github.io/clinic-website-template/" target="_blank" rel="noopener">المعاينة الحيّة ↗</a></div>
+        </article>
+        <article class="mini-card">
+          <span class="flag">قالب حيّ · متجر</span>
+          <h3>متجر النخبة <span class="en">Clothing Store Template</span></h3>
+          <p>قالب متجر ملابس: عرض المنتجات بتصنيفات وصور وأسعار، والطلب بيتم عبر واتساب — مناسب للمحلات اللي بتبيع أونلاين من غير متجر إلكتروني معقّد.</p>
+          <div class="tags"><span class="tag">HTML / CSS / JS</span><span class="tag">عرض منتجات</span><span class="tag">طلب واتساب</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://mostafakhlifa.github.io/store-website-template/" target="_blank" rel="noopener">المعاينة الحيّة ↗</a></div>
+        </article>
+      </div>
+
+      <!-- Chatbot -->
+      <h3 class="subhead">شات بوت للمتاجر</h3>
+      <p class="subhead-desc">مساعد محادثة للمتاجر بيرد على العملاء عن الأسعار والمواصفات والتوصيل وبياخد الطلبات برقم تتبع. بصراحة كاملة: ده ديمو تفاعلي مبني يدويًا (Scripted Demo) بيحاكي تجربة الشات بوت، مش محرك ذكاء اصطناعي LLM.</p>
+      <article class="project">
+        <div class="project-grid">
+          <div class="project-body">
+            <span class="project-flag">ديمو تفاعلي · عربي وإنجليزي</span>
+            <h3>AI Chatbot Demo <span class="en">— Store Assistant</span></h3>
+            <p class="desc">جرّبه بنفسك: اسأل عن سعر منتج أو مواصفاته أو التوصيل، وكمل طلب كامل وهتاخد رقم تتبع. الديمو الإنجليزي لمتجر إلكترونيات VoltEdge Electronics، وفيه نسخة عربية كمان.</p>
+            <ul class="feat">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> ردود فورية عن الأسعار والمواصفات وسياسة التوصيل</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> استلام طلبات خطوة بخطوة مع رقم تتبع لكل طلب</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> مبني يدويًا بالكامل (Scripted) — نموذج للي أقدر أبنيه لمتجرك بمنتجاتك الحقيقية</li>
+            </ul>
+            <div class="tags" style="margin-top:18px"><span class="tag">JavaScript</span><span class="tag">Conversational UI</span><span class="tag">Order Tracking</span></div>
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="https://muse.ai/s/english-ai-chatbot-demo-xra77xh9dnixwf/HOf4zs3TliB9EfMKFCFYVct0aR2q_asdAFyA4ZY_NcM" target="_blank" rel="noopener">الديمو الإنجليزي ↗</a>
+              <a class="btn btn-ghost btn-sm" href="https://mostafakhlifa.github.io/ai-chatbot-demo/" target="_blank" rel="noopener">الديمو العربي ↗</a>
+            </div>
+          </div>
+          <div class="project-visual" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="mock-url">voltedge — store assistant</span></div>
+              <div class="mock-body">
+                <div class="mock-tr"><span class="pill rev">BOT</span><span class="ln"></span></div>
+                <div class="mock-tr"><span class="ln"></span><span class="pill ok">YOU</span></div>
+                <div class="mock-tr"><span class="pill rev">BOT</span><span class="ln"></span><span class="mono" style="font-size:.62rem;color:var(--muted)">ORDER #1042</span></div>
+                <div class="mock-line w80"></div><div class="mock-line w60"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Mobile apps -->
+      <h3 class="subhead">تطبيقات موبايل أندرويد</h3>
+      <p class="subhead-desc">7 تطبيقات مبنية بـ React Native و Expo، عربية بالكامل (RTL) وبتشتغل أوفلاين. كلها متاحة كنسخ تجريبية للتحميل المباشر بصيغة APK للتجربة — لسه مش منشورة على Google Play.</p>
+      <div class="note-box">تنبيه: حمّل الـ APK وفعّل التثبيت من مصادر غير معروفة لو طلب منك، دي نسخ تجريبية للمعاينة قبل النشر الرسمي على المتجر.</div>
+      <div class="mini-grid">
+        <article class="mini-card">
+          <span class="flag app">تطبيق أندرويد · APK</span>
+          <h3>دفتر حسابات المحلات</h3>
+          <p>إدارة كاملة لأي محل: مبيعات وديون ومخزون ومصاريف وتقارير — كل حسابات محلك في جيبك وبتشتغل من غير إنترنت.</p>
+          <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">أوفلاين</span></div>
+          <div class="actions">
+            <a class="btn btn-primary btn-sm" href="https://expo.dev/artifacts/eas/91NzYrZ2vpb0m32lHBx94Js6ePf_ScHXqJl5fYGAk6A.apk" target="_blank" rel="noopener">تحميل APK ↓</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/mostafakhlifa/shop-ledger-app" target="_blank" rel="noopener">الكود على GitHub ↗</a>
+          </div>
+        </article>
+        <article class="mini-card">
+          <span class="flag app">تطبيق أندرويد · APK</span>
+          <h3>أسعار النهاردة</h3>
+          <p>أسعار الخضار والفاكهة والذهب والعملات والبنزين في مكان واحد، مع رسم بياني لحركة السعر آخر 7 أيام، وإعلانات AdMob مدمجة.</p>
+          <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">AdMob</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://expo.dev/artifacts/eas/aeMapb5eMSz5uCvacNyIZ_rPv76pTe6WwtqB2FT2lM4.apk" target="_blank" rel="noopener">تحميل APK ↓</a></div>
+        </article>
+        <article class="mini-card">
+          <span class="flag app">تطبيق أندرويد · APK</span>
+          <h3>قارن سعرك</h3>
+          <p>قارن أسعار منتجات السوبر ماركت قبل ما تشتري: امسح الباركود بالكاميرا، قارن بين المحلات، وابنِ قائمة تسوق ذكية.</p>
+          <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">مسح باركود</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://expo.dev/artifacts/eas/6aIGGy6G8ftnIR0rIaaV3c49XUE55Eu0BeMu98Jak7c.apk" target="_blank" rel="noopener">تحميل APK ↓</a></div>
+        </article>
+        <article class="mini-card">
+          <span class="flag app">تطبيق أندرويد · APK</span>
+          <h3>الجمعية</h3>
+          <p>إدارة الجمعيات الشهرية من غير كراسات: الأعضاء، ترتيب القبض، ومتابعة مين دفع ومين لسه — بحسابات تلقائية.</p>
+          <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">أوفلاين</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://expo.dev/artifacts/eas/e1XHMz6gO-B11Lty5o3OK3S8WC04FvWTz0nl2Dswrf0.apk" target="_blank" rel="noopener">تحميل APK ↓</a></div>
+        </article>
+        <article class="mini-card">
+          <span class="flag app">تطبيق أندرويد · APK</span>
+          <h3>مصاريف العربية</h3>
+          <p>تابع مصاريف عربيتك: بنزين واستهلاك وقطع غيار، مع تنبيهات لمواعيد الصيانة وتجديد الترخيص قبل ما تفوتك.</p>
+          <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">تنبيهات صيانة</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://expo.dev/artifacts/eas/cRBp__hsQk31rIm-6JHCqVR85hZzbdE8iMz4xx7Y4qA.apk" target="_blank" rel="noopener">تحميل APK ↓</a></div>
+        </article>
+        <article class="mini-card">
+          <span class="flag app">تطبيق أندرويد · APK</span>
+          <h3>اطلب صنايعي</h3>
+          <p>اطلب سباك أو كهربائي أو نجار من التطبيق: شوف التقييمات، احجز، وتابع حالة طلبك خطوة بخطوة لحد ما الشغل يخلص.</p>
+          <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">تقييمات ومتابعة</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://expo.dev/artifacts/eas/IlFz-4fi_C2NXpeZZqlQyDDyNM3YeNIHQBPR_CyDvAE.apk" target="_blank" rel="noopener">تحميل APK ↓</a></div>
+        </article>
+        <article class="mini-card">
+          <span class="flag app">تطبيق أندرويد · APK</span>
+          <h3>دواء ماما وبابا</h3>
+          <p>تذكير بمواعيد أدوية الوالدين بإشعارات محلية في معاد كل جرعة، مع متابعة الالتزام عشان تطمن إن الدواء اتاخد في وقته.</p>
+          <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">إشعارات محلية</span></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="https://expo.dev/artifacts/eas/wwCMao5Giu1A4IykuHC7e1RyYT-0mnEuPXsCsGgWiMI.apk" target="_blank" rel="noopener">تحميل APK ↓</a></div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -800,6 +971,32 @@
             <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> إدخال وتنظيم بيانات في جداول وقواعد Access</li>
             <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> تنسيق مستندات Word وعروض PowerPoint</li>
             <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> تحويل البيانات لصيغ جاهزة للاستخدام في موقعك</li>
+          </ul>
+        </div>
+
+        <div class="service">
+          <div class="service-top">
+            <h3>تطبيق موبايل<br />أندرويد</h3>
+            <div class="price"><b>حسب المشروع</b><span>كلّمني للتكلفة</span></div>
+          </div>
+          <p>تطبيق أندرويد بـ React Native و Expo زي التطبيقات السبعة المعروضة في أعمالي — عربي، سريع، وبيشتغل أوفلاين.</p>
+          <ul>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> واجهة عربية كاملة (RTL) متجاوبة مع كل الشاشات</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> حفظ محلي وتشغيل من غير إنترنت + إشعارات</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> تسليم ملف APK جاهز للتجربة على موبايلك</li>
+          </ul>
+        </div>
+
+        <div class="service">
+          <div class="service-top">
+            <h3>قالب جاهز أو<br />شات بوت لمتجرك</h3>
+            <div class="price"><b>حسب المشروع</b><span>كلّمني للتكلفة</span></div>
+          </div>
+          <p>اختصر الوقت: خصّص قالبًا جاهزًا (مطعم / عيادة / متجر) باسمك ومحتواك، أو أضف شات بوت يرد على عملائك وياخد طلباتهم.</p>
+          <ul>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> تخصيص الألوان والشعار والمحتوى والأسعار</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> ربط الطلب والحجز بواتساب نشاطك</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> شات بوت بمنتجاتك الحقيقية وأسعارك وسياساتك</li>
           </ul>
         </div>
       </div>
@@ -866,12 +1063,12 @@
               <span class="ic">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
               </span>
-              شغلي البرمجي الأساسي: Node.js · Express · PostgreSQL
+              شغلي البرمجي الأساسي: Node.js · Express · PostgreSQL · React Native
             </div>
           </div>
           <div class="copy-row">
             <button class="btn btn-light" id="copyEmail" type="button">انسخ الإيميل</button>
-            <a class="btn btn-outline-w" href="https://arabic-step-for-life-production.up.railway.app/" target="_blank" rel="noopener">شوف المشروع الحيّ ↗</a>
+            <a class="btn btn-outline-w" href="https://arabicstepforlife.org" target="_blank" rel="noopener">شوف المشروع الحيّ ↗</a>
           </div>
         </div>
 
@@ -882,6 +1079,9 @@
           <label>نوع المشروع
             <select id="fType">
               <option value="موقع كامل بلوحة تحكم">موقع كامل بلوحة تحكم</option>
+              <option value="تطبيق موبايل أندرويد">تطبيق موبايل أندرويد</option>
+              <option value="قالب موقع جاهز وتخصيصه">قالب موقع جاهز وتخصيصه</option>
+              <option value="شات بوت لمتجر">شات بوت لمتجر</option>
               <option value="صفحة هبوط">صفحة هبوط</option>
               <option value="إصلاح أو إضافة ميزة لموقع موجود">إصلاح أو إضافة ميزة لموقع موجود</option>
               <option value="إدخال بيانات / تنسيق ملفات">إدخال بيانات / تنسيق ملفات</option>
